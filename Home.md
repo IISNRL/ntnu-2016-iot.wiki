@@ -8,3 +8,4 @@
 ## Resources
 * IoT [[platforms]]
 * [[Sensors]] used in this course
+* [[Data analysis tools]]
