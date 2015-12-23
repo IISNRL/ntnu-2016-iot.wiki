@@ -1,10 +1,10 @@
-* MediaTek LinkIt One
 * Arduino Uno
 * Arduino Yun
 * Intel Edison
-* Raspberry Pi
+* MediaTek LinkIt Smart 7688
+* MediaTek LinkIt One
 * NodeMCU
 * Particle Photon
-* Tisun
+* Raspberry Pi
 * Realtek Ameba
-* MediaTek LinkIt Smart 7688
+* Tisun
