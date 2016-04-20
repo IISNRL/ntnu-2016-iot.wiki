@@ -2,8 +2,8 @@
 
 ## Projects
 * [[智慧拐杖]]
-* * Hardware
-* * * Arduino 101 (w/ g-sensor, gyro, bluetooth)
+  * Hardware
+    * Arduino 101 (w/ g-sensor, gyro, bluetooth)
 * * * additional sensor/board/etc: wifi, pressure
 * * * (may have to compare with 小米手環)
 * * Internet application
