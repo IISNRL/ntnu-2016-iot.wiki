@@ -11,15 +11,23 @@
     * Line/FB message of emergency alert (e.g., falling)
     * (may consider to have an phone app interacting with the device)
 * [[智慧杯蓋]]
-  * Arduino 101 (w/ g-sensor, gyro, bluetooth)
-    * built-in: g-sensor, gyro, bluetooth
+  * Hardware
+    * Arduino 101 (w/ g-sensor, gyro, bluetooth)
     * additional sensor/board/etc: 超音波測距
   * Internet application
     * FB/email message of daily drinking summary (e.g., times of drinking,  每次喝多少, 多久喝一次)
     * Line/FB message of early alarm (reminder to drink)
     * (may consider to have an phone app interacting with the device)
 * [[電子圍籬]]
-
+  * Hardware
+    * MediaTek LinkIt Smart 7688 Duo (w/ wifi)
+    * additional sensor/board/etc: camera, light sensor, laser source, PIR
+  * Issues
+    * false alarm (樹葉、小鳥)，反應時間
+    * comparing to the existing systems
+  * Internet application
+    * FB/email message of daily drinking summary (e.g., times of drinking,  每次喝多少, 多久喝一次)
+    * Line/FB message of alerts (外來入侵者或小朋友進入禁區)
 
 ## Resources
 * IoT [[platforms]]
