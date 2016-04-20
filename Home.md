@@ -21,7 +21,7 @@
 * [[電子圍籬]]
   * Hardware
     * MediaTek LinkIt Smart 7688 Duo (w/ wifi)
-    * additional sensor/board/etc: camera, light sensor, laser source, PIR
+    * additional sensor/board/etc: camera, light sensor, IR emitter, PIR
   * Issues
     * false alarm (樹葉、小鳥)，反應時間
     * comparing to the existing systems
