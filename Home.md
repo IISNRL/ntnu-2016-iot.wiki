@@ -1,7 +1,7 @@
 # NTNU-2016-IoT WiKi
 
 ## Projects
-* [[智慧拐杖]]
+* [智慧拐杖](project_1)
   * Hardware
     * Arduino 101 (w/ g-sensor, gyro, bluetooth)
     * additional sensor/board/etc: wifi, pressure
