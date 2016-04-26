@@ -1,5 +1,10 @@
 # NTNU-2016-IoT WiKi
-
+## Requirements
+* Each project needs to have three technical components: sensing, network, and data analysis.
+* IoT data has to be transmitted to the assigned MQTT broker (crecaptcha.org; port: 1883) with the assigned topic:
+  * first project: NTNU/Project/1
+  * second project: NTNU/Project/2
+  * third project: NTNU/Project/3
 ## Projects
 * [智慧拐杖](project_1)
   * Hardware
