@@ -30,6 +30,6 @@
     * Line/FB message of alerts (外來入侵者或小朋友進入禁區)
 
 ## Resources
-* IoT [[platforms]]
+* [[IoT Platforms]]
 * [[Sensors]] used in this course
 * [[Data analysis tools]]
