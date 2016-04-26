@@ -5,6 +5,7 @@
   * first project: NTNU/Project/1
   * second project: NTNU/Project/2
   * third project: NTNU/Project/3
+
 ## Projects
 * [智慧拐杖](project_1)
   * Hardware
