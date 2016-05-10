@@ -1,0 +1,1 @@
+Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project3
