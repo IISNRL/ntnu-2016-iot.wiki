@@ -6,8 +6,10 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 ## 硬體需求
 
-- hardware 1
-- hardware 2
+- Arduino 101
+- UltraSonic Sensor
+- 便宜的杯蓋
+- 行動電源
 
 ## 硬體開發
 
