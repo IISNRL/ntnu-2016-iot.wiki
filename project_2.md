@@ -32,5 +32,4 @@ youtube 影片？
 1. 網站
 - Arduino Client for MQTT [http://pubsubclient.knolleary.net/](http://pubsubclient.knolleary.net/)
 
-- 
 2. 論文
