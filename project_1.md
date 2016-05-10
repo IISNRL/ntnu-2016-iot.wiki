@@ -19,9 +19,8 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project1
 
 ## 網路應用描述
 
-- 功能一
+- 傳送拐杖平衡狀態至特定設備
 
-- 功能二
 
 ## 實驗/Demo
 
