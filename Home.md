@@ -39,3 +39,6 @@
 * [[IoT Platforms]]
 * [[Sensors]] used in this course
 * [[Data analysis tools]]
+
+## Related Contests
+* Taiwan Mobile Hero Contest: https://www.mobilehero.com
