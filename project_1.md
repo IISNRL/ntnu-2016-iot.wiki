@@ -2,22 +2,26 @@
 
 Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project1
 
-## 計畫描述
-
-XXX
+計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述
 
 ## 硬體需求
 
-XXX
+- hardware 1
+- hardware 2
 
 ## 硬體開發
 
-XXX
+- 步驟一
+
+- 步驟二
 
 ## 網路應用描述
 
-XXX
+- 功能一
+
+- 功能二
 
 ## 參考資料
 
-XXX
+1. 網站
+2. 論文
