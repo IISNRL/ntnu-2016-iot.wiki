@@ -2,7 +2,7 @@
 
 Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project1
 
-計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述計畫描述
+利用Genuino 101裝在拐杖上，偵測使用者拿著拐杖時，若是發生跌倒之類的事情，即可透過Grove-Uart WIfi傳送訊息至手機(透怪LINE或MESSAGER)或是小米手環，即可達到告知他人，拐杖使用者跌倒之類的事情
 
 ## 硬體需求
 
