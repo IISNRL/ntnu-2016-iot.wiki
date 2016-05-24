@@ -13,9 +13,9 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 ## 硬體開發
 
-- 步驟一
+- 步驟一：編寫超音波測距感測器的程式
 
-- 步驟二
+- 步驟二：
 
 ## 網路應用描述
 
@@ -31,6 +31,10 @@ youtube 影片？
 
 1. 網站
 
+- Arduino 101 [https://www.arduino.cc/en/Main/ArduinoBoard101](https://www.arduino.cc/en/Main/ArduinoBoard101)
+
 - Arduino Client for MQTT [http://pubsubclient.knolleary.net/](http://pubsubclient.knolleary.net/)
+
+- 
 
 2. 論文
