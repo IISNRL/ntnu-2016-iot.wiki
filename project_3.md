@@ -41,6 +41,7 @@ youtube 影片？
 ## 參考資料
 
 1. 網站
+
 (linkit 7688 duo Basic Guideline)
 https://labs.mediatek.com/site/global/developer_tools/mediatek_linkit_smart_7688/whatis_7688/index.gsp
 
@@ -49,4 +50,5 @@ http://yehnan.blogspot.tw/2013/05/arduino.html
 
 (紅外線接收基本指引，Grove Infrared Sensor)
 http://www.seeedstudio.com/wiki/Grove_-_Infrared_Emitter#IRSendRev_Library
+
 2. 論文
