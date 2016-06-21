@@ -10,29 +10,35 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project3
 
 ## 硬體需求
 
+- Arduino Yun
 - Linkit 7688 Duo
 - Digital Light Sensor
 - Infrared Emitter & Receiver
-- 4 pin male jumper to grove 4 pin Conversion Cable
-- 冰棒杆(製作簡易校園用)
+- PIR
+- 空盒子(模擬圍牆)
+- Android cellphone 
+- usb otg cable
+- logic webcam 
 
 ## 硬體開發
 
-- 步驟一
+- 使用 PIR 感測是否有人經過，如果是則開啟 Infrared Emitter
 
-- 步驟二
+- 使用Digital Light Sensor來感測光的強度，並根據前後光感值的差是否跨過閾值來啟動 Infrared Receiver
+
+- 如果同時開啟，Receiver 端會接收到訊號，並發送Email通知
 
 ## 軟體設計描述
 
-- Digital Light Sensor 感測一整天光線分佈數據，並統計晴天與陰天之光線曲線，使其並不是在低於某個值發出通知，而是比較該時段之光線平均來判斷是否有物體經過。 此舉使得夜晚圍籬能可以發揮作用。
+- 在linkit 7688端，前後光感設三秒 delay，測得其變化
 
-- 步驟二
+- 於linkit內安裝ffmpeg，並使用其可提供JavaScript執行的功能，完成視訊串流
 
 ## 網路應用描述
 
-- 功能一
+- 功能一 即時串流 webcam 至 Media Cloud Sandbox
 
-- 功能二
+- 功能二 使用 Temboo 與 Ethernet 發送 Email
 
 ## 實驗/Demo
 
@@ -51,4 +57,12 @@ http://yehnan.blogspot.tw/2013/05/arduino.html
 (紅外線接收基本指引，Grove Infrared Sensor)
 http://www.seeedstudio.com/wiki/Grove_-_Infrared_Emitter#IRSendRev_Library
 
-2. 論文
+(PIR的使用說明)
+http://coopermaa2nd.blogspot.tw/2011/03/arduino-pir-motion-sensor-led.html
+
+(Temboo)
+https://temboo.com/library
+
+(Media Cloud Sandbox)
+https://mcs.mediatek.com/
+
