@@ -21,13 +21,16 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project3
 
 ## 硬體開發
 日間:
+
 -圍牆上安裝camera，每個牆柱上PIR紅外線人體感測、牆上內外設置兩組Infrared Emitter及Receiver。
+
 -在牆柱間設置PIR紅外線人體感測，當感測是否有人經過時，兩道防線在圍牆上的 Infrared Emitter及Receiver會被開啟，
  當有意人士跨越圍牆，第一道Infrared 被中斷，系統會將影像訊息發出系統警報到警衛手機，警衛可在手機上即時辨別當下的情況。
 
 夜間:
--圍牆上安裝camera、每個牆柱上PIR紅外線人體感測、牆上內外設置兩組Infrared Emitter及Receiver、
- **使用Digital Light Sensor來感測光的強度，。**
+
+-圍牆上安裝camera、每個牆柱上PIR紅外線人體感測、牆上內外設置兩組Infrared Emitter及Receiver、**使用Digital Light Sensor來感測光的強度，。**
+
 -在牆柱間設置PIR紅外線人體感測，當感測是否有人經過時，感測光會開啟達到嚇阻效用，設置在圍牆上的光感測器會開始接收光源，當有人作勢跨越圍牆，產生影子或者遮光，因夜間在校園躲藏方便，必須更早發現有意人士的行蹤，所以根據前後光感值的差，設置在圍牆上的兩道防線 Infrared Emitter及Receiver就會被開啟，系統會將影像訊息發出系統警報到警衛手機，警衛可在手機上即時辨別當下的情況。
 
 ## 軟體設計描述
