@@ -74,10 +74,10 @@ https://temboo.com/library
 (Media Cloud Sandbox)
 https://mcs.mediatek.com/
 
-![linkit 7688](http://imgur.com/UGVxmkD)
-![webcam](http://imgur.com/VaBIpmD)
-![demo]( http://imgur.com/rjW3azK)
-![Yun](http://imgur.com/H6VAkWD)
-![IR omitter](http://imgur.com/rkhMJVg)
-![Light Sensor](http://imgur.com/ZcvfJNv)
-![IR receiver](http://imgur.com/BTHPVJ3)
+![linkit 7688](http://imgur.com/uflV9aZ)
+![webcam](http://imgur.com/W6EoRj6)
+![demo](http://imgur.com/32qr7ks)
+![Yun](http://imgur.com/wdU2t0h)
+![IR omitter](http://imgur.com/SrkzwHX)
+![Light Sensor](http://imgur.com/TOlP8sf)
+![IR receiver](http://imgur.com/x2kSHOP)
