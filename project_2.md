@@ -13,7 +13,7 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 - 便宜的杯蓋
 
-- 行動電源
+- 行動電源或是其他以USB供電的方式
 
 - 支援BLE的手機
 
