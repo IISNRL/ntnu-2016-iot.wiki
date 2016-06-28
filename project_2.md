@@ -2,20 +2,26 @@
 
 Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
-智慧杯蓋能藉由觀察水杯水量變化，記錄使用者每日喝水習慣，利用藍芽將資訊傳送至手機，並且統計每日喝水量、喝水次數、喝水間隔與每次喝水量等資料，進而圖表化呈現給使用者，另外也能在使用者水量補充不足時，傳送 Facebook 或 Line 訊息提醒使用者。
+智慧杯蓋能藉由觀察水杯水量變化，記錄使用者每日喝水習慣，利用藍芽BLE將資訊傳送至手機，並且統計每日喝水量、喝水次數、喝水間隔與每次喝水量等資料，進而圖表化呈現給使用者，另外也能在使用者水量補充不足時，傳送訊息到手機中提醒使用者，另外可於社群網站與朋友分享每日喝水量互相比賽。
+目前設計可於任何圓柱狀的的杯子使用，只要將杯蓋翻起就可以自動蒐集喝水資訊。
 
 ## 硬體需求
 
 - Arduino 101
-- UltraSonic Sensor
+- UltraSonic Sensor *2
 - 便宜的杯蓋
 - 行動電源
+- 支援BLE的手機
 
 ## 硬體開發
 
-- 步驟一：編寫超音波測距感測器的程式
+- 步驟一：安裝超音波測距感測器，其中一個垂直往下，一個至於杯子的圓心。
 
-- 步驟二：
+- 步驟二：依照程式中定義的PIN腳將感測器的線接上。
+
+- 步驟三：下載程式碼並且燒錄於開發板中。
+
+- 步驟四：固定好感測器及板子於杯蓋上。
 
 ## 網路應用描述
 
@@ -25,7 +31,7 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 ## 實驗/Demo
 
-youtube 影片？
+
 
 ## 參考資料
 
@@ -35,6 +41,6 @@ youtube 影片？
 
 - Arduino Client for MQTT [http://pubsubclient.knolleary.net/](http://pubsubclient.knolleary.net/)
 
-- 
+- Bluetooth Development [https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx](https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx)
 
 2. 論文
