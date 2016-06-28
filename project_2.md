@@ -8,9 +8,13 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 ## 硬體需求
 
 - Arduino 101
+
 - UltraSonic Sensor *2
+
 - 便宜的杯蓋
+
 - 行動電源
+
 - 支援BLE的手機
 
 ## 硬體開發
@@ -29,9 +33,13 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 - 藉由手機 3G/4G 通知使用者 Facebook 喝水資訊
 
-## 實驗/Demo
+## 使用說明
 
+- 將安裝好的杯蓋水平放置於杯子上
 
+- 喝水時將杯蓋翻面，感測器朝上就會在蓋回時自動計算水面高度差異，並且計算體積
+
+- 以手機接收杯蓋傳出的BLE資訊做資料分析
 
 ## 參考資料
 
@@ -42,5 +50,3 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 - Arduino Client for MQTT [http://pubsubclient.knolleary.net/](http://pubsubclient.knolleary.net/)
 
 - Bluetooth Development [https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx](https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx)
-
-2. 論文
