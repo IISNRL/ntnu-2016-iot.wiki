@@ -50,3 +50,5 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 - Arduino Client for MQTT [http://pubsubclient.knolleary.net/](http://pubsubclient.knolleary.net/)
 
 - Bluetooth Development [https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx](https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx)
+
+- Arduino - CurieBLE [https://www.arduino.cc/en/Reference/CurieBLE](https://www.arduino.cc/en/Reference/CurieBLE)
