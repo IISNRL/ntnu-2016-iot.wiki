@@ -81,4 +81,4 @@ https://mcs.mediatek.com/
 ![IR omitter](http://imgur.com/SrkzwHX)
 ![Light Sensor](http://imgur.com/TOlP8sf)
 ![IR receiver](http://imgur.com/x2kSHOP)
-![師大分部](https://drive.google.com/file/d/0B9r50R1Kq1EUdzI4Z3ZSMUhOWkk/view?usp=sharing)
+![師大分部](blob:https%3A//drive.google.com/5f039046-7444-443f-9b12-e64c2c142266)
