@@ -21,6 +21,10 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project1
 
 - 傳送拐杖平衡狀態至特定設備
 
+- 提醒使用者之監護人使用者是否跌倒
+
+- 觀測使用者使用柺杖行走之步數
+
 
 ## 實驗/Demo
 
