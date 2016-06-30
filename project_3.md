@@ -74,7 +74,7 @@ https://temboo.com/library
 (Media Cloud Sandbox)
 https://mcs.mediatek.com/
 
-![linkit 7688](http://imgur.com/YISBFD5)
+![linkit 7688](http://i.imgur.com/YISBFD5.jpg)
 ![webcam](http://imgur.com/W6EoRj6)
 ![demo](http://imgur.com/32qr7ks)
 ![Yun](http://imgur.com/wdU2t0h)
