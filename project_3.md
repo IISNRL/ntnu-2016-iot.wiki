@@ -50,7 +50,7 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project3
 
 ## 實驗/Demo
 
-youtube 影片？
+youtube：https://www.youtube.com/watch?v=tRtZFsQdQPw&feature=youtu.be
 
 ## 參考資料
 
