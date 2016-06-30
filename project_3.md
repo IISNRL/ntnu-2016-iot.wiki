@@ -2,6 +2,8 @@
 
 Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project3
 
+![師大分部](http://i.imgur.com/oz3WBi6.jpg)
+
 世風日下，人心惶惶，前陣子才發生的國小女童割喉案，深怕往後類似模仿犯，兒童安全，備受堪憂。
 如今，國小校園，我們沒辦法有效管理各種人員進出，假若有心人士翻牆犯案，沒有即時的通報系統，無法掌握可疑份子行蹤!
 
@@ -75,10 +77,9 @@ https://temboo.com/library
 https://mcs.mediatek.com/
 
 ![linkit 7688](http://i.imgur.com/YISBFD5.jpg)
-![webcam](http://imgur.com/W6EoRj6)
-![demo](http://imgur.com/32qr7ks)
-![Yun](http://imgur.com/wdU2t0h)
-![IR omitter](http://imgur.com/SrkzwHX)
-![Light Sensor](http://imgur.com/TOlP8sf)
-![IR receiver](http://imgur.com/x2kSHOP)
-![師大分部](blob:https%3A//drive.google.com/5f039046-7444-443f-9b12-e64c2c142266)
+![webcam](http://i.imgur.com/GNU1iXW.jpg)
+![Yun](http://i.imgur.com/t6HRupa.jpg)
+![IR omitter](http://i.imgur.com/Q0xa3KO.jpg)
+![Light Sensor](http://i.imgur.com/ngiqY7a.jpg)
+![IR receiver](http://i.imgur.com/ETeMEkA.jpg)
+
