@@ -43,7 +43,12 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 ## Demo
 
-* ![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.54.52.jpg?raw=true)
+![上面](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.54.52.jpg?raw=true)
+![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.55.23.jpg?raw=true)
+![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.55.36.jpg?raw=true)
+![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.55.55.jpg?raw=true)
+![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.56.14.jpg?raw=true)
+![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.56.24.jpg?raw=true)
 
 ## 參考資料
 
