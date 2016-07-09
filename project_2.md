@@ -41,6 +41,10 @@ Code: https://github.com/IISNRL/ntnu-2016-iot/tree/master/term-projects/project2
 
 - 以手機接收杯蓋傳出的BLE資訊做資料分析
 
+## Demo
+
+* ![](https://github.com/IISNRL/ntnu-2016-iot/blob/master/term-projects/project2/2016-07-10%2002.54.52.jpg?raw=true)
+
 ## 參考資料
 
 1. 網站
